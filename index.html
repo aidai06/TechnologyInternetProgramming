@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Проект: Загадки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Загадки</h2>
+<div class="task">
+    <p>Без крыльев летает, без голоса говорит,
+В сердце живёт, но руками не схватить.</p>
+    <button onclick="toggleAnswer(this)">Показать ответ</button>
+    <p class="answer"> Любовь</p>
+</div>
+<div class="task">
+    <p>Что человек прячет от других чаще всего, но хочет, чтобы его поняли именно через это?</p>
+    <button onclick="toggleAnswer(this)">Показать ответ</button>
+    <p class="answer"> Свою душу</p>
+</div>
+
+<div class="task">
+    <p>Что можно сломать, даже не касаясь?</p>
+    <button onclick="toggleAnswer(this)">Показать ответ</button>
+    <p class="answer">Обещание</p>
+</div>
+<div class="task">
+    <p>Что всегда идёт, но никогда не приходит?</p>
+    <button onclick="toggleAnswer(this)">Показать ответ</button>
+    <p class="answer">Время</p>
+</div>
+
+<div class="task">
+    <p>Чем можно поделиться только один раз?
+</p>
+    <button onclick="toggleAnswer(this)">Показать ответ</button>
+    <p class="answer">Секретом</p>
+</div>
+<div class="task">
+    <p>Что можно поднять, но никогда нельзя к нему прикоснуться?
+</p>
+    <button onclick="toggleAnswer(this)">Показать ответ</button>
+    <p class="answer">Настроение</p>
+</div>
+<div class="task">
+    <p>Сокровище, но не из золота,
+Живёт внутри, а светит наружу.
+Что это?
+</p>
+    <button onclick="toggleAnswer(this)">Показать ответ</button>
+    <p class="answer">Сердце</p>
+</div>
+<h2>Drag and Drop</h2>
+
+<div class="container">
+    <div class="box" draggable="true" id="item">Перетащи, если хочешь получить 100б у Чолпон эже😭 </div>
+       <div class="box" draggable="true" id="item1">Перетащи, если хочешь спать😴 </div>
+              <div class="box" draggable="true" id="item2">Перетащи, если любишь котят😼</div>
+    <div class="dropzone" id="dropzone">Сюда</div>
+</div>
+
+<script src="aidai.js"></script>
+</body>
+</html>
